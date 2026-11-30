@@ -1,4 +1,4 @@
-=== FRNET Audio ===
+=== FRNET Audio – AI Text to Speech ===
 Contributors: frneteu
 Tested up to: 7.1
 Tags: text to speech, audio, elevenlabs, accessibility

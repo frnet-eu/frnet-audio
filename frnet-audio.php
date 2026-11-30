@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: FRNET Audio
+ * Plugin Name: FRNET Audio – AI Text to Speech
  * Description: Background post narration and MP3 player.
  * Version: 1.0.0
  * Author URI: https://frnet.eu/
