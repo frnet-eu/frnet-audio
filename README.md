@@ -6,7 +6,7 @@ FRNET Audio is a WordPress plugin that generates MP3 narration of published post
 
 ## Installation
 
-Download a packaged release when available, or place this repository's plugin files in `wp-content/plugins/frnet-audio/`. Activate FRNET Audio, open Settings → FRNET Audio, enter your API key and voice ID, and save. Open a published, non-password-protected post and start generation. WP-Cron must be operational. PHP 7.4+ with mbstring is required. The current interface is Polish.
+Download a packaged release when available, or place this repository's plugin files in `wp-content/plugins/frnet-audio/`. Activate FRNET Audio, open Settings → FRNET Audio, enter your API key and voice ID, and save. Open a published, non-password-protected post and start generation. WP-Cron must be operational. PHP 7.4+ with mbstring is required. The interface defaults to English and includes Polish translations.
 
 ## Privacy and costs
 
@@ -17,7 +17,7 @@ ElevenLabs receives the API key for authentication, voice/model settings and art
 
 ## Development status
 
-PHP and JavaScript syntax checks are not a substitute for WordPress integration tests. Internationalization, Plugin Check, concurrency and file lifecycle review remain outstanding. Do not install alongside the private edition on the same site.
+PHP and JavaScript syntax checks are not a substitute for WordPress integration tests. Plugin Check, concurrency and file lifecycle review remain outstanding. Do not install alongside the private edition on the same site.
 
 ## License
 

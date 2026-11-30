@@ -1,0 +1,248 @@
+msgid ""
+msgstr "Project-Id-Version: FRNET Audio 1.0.0-beta.1\nLanguage: \nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid " (merging MP3)"
+msgstr ""
+
+msgid " · WP-Cron disabled (requires external cron)"
+msgstr ""
+
+msgid ". Save the settings above."
+msgstr ""
+
+msgid "API key"
+msgstr ""
+
+msgid "Above content"
+msgstr ""
+
+msgid "Article audio player"
+msgstr ""
+
+msgid "Audio position"
+msgstr ""
+
+msgid "Automation"
+msgstr ""
+
+msgid "Back 15 seconds"
+msgstr ""
+
+msgid "Below content"
+msgstr ""
+
+msgid "Cancel job"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Connection successful. Select a voice and save settings."
+msgstr ""
+
+msgid "Detach audio"
+msgstr ""
+
+msgid "Detach audio from the post?"
+msgstr ""
+
+msgid "Download MP3"
+msgstr ""
+
+msgid "ElevenLabs privacy policy"
+msgstr ""
+
+msgid "End narration after a specified phrase"
+msgstr ""
+
+msgid "Enter API key"
+msgstr ""
+
+msgid "Enter an API key, voice ID and post content."
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "FRNET Audio · AI narration"
+msgstr ""
+
+msgid "Fetch voices / test connection"
+msgstr ""
+
+msgid "Forward 15 seconds"
+msgstr ""
+
+msgid "Generate / restart"
+msgstr ""
+
+msgid "Generate on first publication (uses credits)"
+msgstr ""
+
+msgid "Generation uses WP-Cron. The API key is stored on the WordPress server and sent to ElevenLabs for authentication. During generation, the post title and content are sent to ElevenLabs. Recordings are public MP3 files."
+msgstr ""
+
+msgid "In progress"
+msgstr ""
+
+msgid "Listen to the article"
+msgstr ""
+
+msgid "Listening to existing samples does not require synthesis. Select a voice, then save the settings above."
+msgstr ""
+
+msgid "Loading status…"
+msgstr ""
+
+msgid "Missing MP3 segment"
+msgstr ""
+
+msgid "Mute"
+msgstr ""
+
+msgid "Narration ending"
+msgstr ""
+
+msgid "Next job: "
+msgstr ""
+
+msgid "No JSON response (check the API log)."
+msgstr ""
+
+msgid "No job"
+msgstr ""
+
+msgid "No matching voices."
+msgstr ""
+
+msgid "No sample available"
+msgstr ""
+
+msgid "No scheduled job"
+msgstr ""
+
+msgid "Pause"
+msgstr ""
+
+msgid "Permission denied"
+msgstr ""
+
+msgid "Play"
+msgstr ""
+
+msgid "Playback speed"
+msgstr ""
+
+msgid "Player color"
+msgstr ""
+
+msgid "Please wait…"
+msgstr ""
+
+msgid "Position"
+msgstr ""
+
+msgid "Processing in background"
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Request failed"
+msgstr ""
+
+msgid "Resume job"
+msgstr ""
+
+msgid "Sample ready."
+msgstr ""
+
+msgid "Sample: "
+msgstr ""
+
+msgid "Save the post before generating. Detaching does not delete the MP3 from the media library."
+msgstr ""
+
+msgid "Saved text: %1$s characters. Estimated credits: %2$s (rate depends on plan)."
+msgstr ""
+
+msgid "Saved – leave blank"
+msgstr ""
+
+msgid "Search voices"
+msgstr ""
+
+msgid "Search voices…"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Select a voice"
+msgstr ""
+
+msgid "Selected"
+msgstr ""
+
+msgid "Selected "
+msgstr ""
+
+msgid "Shortcode only"
+msgstr ""
+
+msgid "Show author link"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
+
+msgid "Start generation? This uses credits."
+msgstr ""
+
+msgid "Terms of use"
+msgstr ""
+
+msgid "Test saved voice (uses credits)"
+msgstr ""
+
+msgid "The phrase will be read. Text after it will be skipped."
+msgstr ""
+
+msgid "The post must be public and not password protected."
+msgstr ""
+
+msgid "This is a FRNET Audio voice sample."
+msgstr ""
+
+msgid "Time: "
+msgstr ""
+
+msgid "Unable to add audio to the media library."
+msgstr ""
+
+msgid "Unable to create MP3"
+msgstr ""
+
+msgid "Unable to create directory."
+msgstr ""
+
+msgid "Unable to load audio."
+msgstr ""
+
+msgid "Unable to merge MP3 segments"
+msgstr ""
+
+msgid "Unable to play audio."
+msgstr ""
+
+msgid "Unable to read status: "
+msgstr ""
+
+msgid "Unable to write MP3."
+msgstr ""
+
+msgid "Unmute"
+msgstr ""
+
+msgid "[redacted]"
+msgstr ""
