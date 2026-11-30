@@ -1,230 +1,65 @@
 
-# FRNET Audio
+# FRNET Audio – AI Text to Speech
 
 **English | [Polski](#wersja-polska)**
 
 ![Version](https://img.shields.io/badge/version-1.0.0-orange)
 ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-blue)
-![Languages](https://img.shields.io/badge/languages-EN%20%7C%20PL-green)
 ![Syntax checks](https://github.com/frnet-eu/frnet-audio/actions/workflows/tests.yml/badge.svg)
 
-**AI-powered audio narration for WordPress.**
-
-FRNET Audio is a free WordPress plugin that converts published articles into natural-sounding MP3 audio using artificial intelligence and the ElevenLabs API.
-
-Give your readers the ability to listen to articles instead of reading them, improving content accessibility and user experience.
-
-Developed by [FRNET.eu](https://frnet.eu/).
+WordPress plugin for MP3 narration of published posts using your own ElevenLabs account. Includes background generation, voice previews, playback speed, downloads and optional author credit. English and Polish interface.
 
 ## Features
 
-- AI-powered text-to-speech using ElevenLabs.
-- High-quality MP3 audio generation.
-- Background processing using WP-Cron.
-- Voice selection and voice previews.
-- Integrated audio player.
-- Playback speed controls.
-- MP3 downloads.
-- Automatic audio generation.
-- Automatic audio duration calculation.
-- LiteSpeed Cache integration.
-- Customizable player colors.
-- Optional "Powered by frnet.eu" credit.
-- English and Polish translations.
-- Automatic language selection based on WordPress settings.
-
-## Requirements
-
-- WordPress.
-- PHP 7.4 or newer.
-- PHP mbstring extension.
-- Operational WP-Cron.
-- ElevenLabs account and API key.
-- Write access to the WordPress uploads directory.
+- AI text-to-speech with ElevenLabs.
+- MP3 generation in the background using WP-Cron.
+- Voice selection and previews.
+- Integrated audio player, playback speed controls and MP3 downloads.
+- Automatic generation and duration calculation.
+- Customizable player colors and LiteSpeed Cache integration.
+- Optional author credit and English/Polish translations.
 
 ## Installation
 
-1. Download the plugin package from GitHub Releases when available.
-2. Open Plugins → Add New → Upload Plugin in WordPress.
-3. Upload the ZIP package and activate FRNET Audio.
-4. Open Settings → FRNET Audio.
-5. Enter your ElevenLabs API key.
-6. Select your preferred voice and model.
-7. Save your settings.
-8. Generate audio for a published, non-password-protected post.
-
-## ElevenLabs API permissions
-
-The API key should have the following permissions:
-
-| Permission | Access |
-|---|---|
-| Text to Speech | Access |
-| Voices | Read |
-| Models | Access |
-
-Full account access is not required.
-
-Create your API key at [ElevenLabs](https://elevenlabs.io/app/settings/api-keys).
+Upload the plugin ZIP, activate it, open Settings → FRNET Audio, enter your API key and voice ID, and save. Generate audio from a published, non-password-protected post. Requires PHP 7.4+, mbstring and working WP-Cron. Enable Text to Speech access and Voices: Read on your API key.
 
 ## Privacy and costs
 
-FRNET Audio is free and open-source software. An ElevenLabs account is required to generate audio. Generation may consume paid ElevenLabs credits.
+ElevenLabs receives authentication credentials, voice/model settings and article or test text. Voice previews may contact external hosts. Generation may consume paid credits. MP3 files are public; local recordings are removed when posts become non-public or are deleted, but external caches and downloaded copies cannot be recalled. Do not generate confidential content. Automatic generation and author credit default to off.
 
-ElevenLabs receives the API key for authentication, voice and model settings, and article or test text. Voice previews may contact external hosts.
+[Terms](https://elevenlabs.io/terms-of-use) | [Privacy](https://elevenlabs.io/privacy-policy)
 
-Generated MP3 files are stored locally in the WordPress uploads directory and are publicly accessible.
+## Status and license
 
-The plugin removes locally generated recordings when a post becomes non-public or is deleted. External caches and previously downloaded copies cannot be recalled.
-
-Do not generate confidential content.
-
-Automatic generation and author credit are disabled by default on new installations.
-
-- [ElevenLabs Terms of Service](https://elevenlabs.io/terms-of-use)
-- [ElevenLabs Privacy Policy](https://elevenlabs.io/privacy-policy)
-
-## Changelog
-
-### 1.0.0
-
-- Initial public release.
-- English and Polish interface.
-- Improved security and file lifecycle management.
-- Background generation and concurrency protection.
-- Improved ElevenLabs API error handling.
-- WordPress coding standards improvements.
-- Optimized audio player asset loading.
-- LiteSpeed Cache integration.
-
-## Project status
-
-Version 1.0.0 is prepared for public distribution. Final release validation and WordPress.org submission are pending.
-
-Do not install the public and private editions on the same WordPress website.
-
-## Support and development
-
-- [Official website](https://frnet.eu/)
-- [GitHub Issues](https://github.com/frnet-eu/frnet-audio/issues)
-- [GitHub Releases](https://github.com/frnet-eu/frnet-audio/releases)
-
-## License
-
-GPL-2.0-or-later.
-
-Copyright 2026 FRNET.eu.
-
----
+Version 1.0.0 is available on [GitHub Releases](https://github.com/frnet-eu/frnet-audio/releases). Submitted to WordPress.org on November 30, 2026; review pending. Do not install alongside the private edition. GPL-2.0-or-later. Developed by [FRNET.eu](https://frnet.eu/).
 
 # Wersja polska
 
-**[English](#frnet-audio) | Polski**
+**[English](#frnet-audio--ai-text-to-speech) | Polski**
 
-**Inteligentne udźwiękowienie artykułów WordPress.**
-
-FRNET Audio to bezpłatna wtyczka do WordPressa, która przekształca opublikowane artykuły w naturalnie brzmiące nagrania MP3 przy wykorzystaniu sztucznej inteligencji oraz API ElevenLabs.
-
-Wtyczka umożliwia użytkownikom odsłuchiwanie artykułów zamiast ich czytania, zwiększając dostępność treści oraz komfort korzystania ze strony internetowej.
-
-Projekt opracowany przez [FRNET.eu](https://frnet.eu/).
+Wtyczka WordPress generująca nagrania MP3 z opublikowanych wpisów przy użyciu własnego konta ElevenLabs. Oferuje generowanie w tle, próbki głosów, regulację prędkości, pobieranie MP3 oraz opcjonalne oznaczenie autora. Interfejs polski i angielski.
 
 ## Funkcjonalności
 
-- Synteza mowy wykorzystująca sztuczną inteligencję ElevenLabs.
-- Generowanie wysokiej jakości nagrań MP3.
-- Generowanie nagrań w tle za pomocą WP-Cron.
+- Synteza mowy AI z ElevenLabs.
+- Generowanie MP3 w tle za pomocą WP-Cron.
 - Wybór głosów i odsłuchiwanie próbek.
-- Zintegrowany odtwarzacz audio.
-- Regulacja prędkości odtwarzania.
-- Pobieranie plików MP3.
-- Automatyczne generowanie nagrań.
-- Automatyczne obliczanie długości nagrania.
-- Integracja z LiteSpeed Cache.
-- Personalizacja kolorystyki odtwarzacza.
-- Opcjonalne oznaczenie „Powered by frnet.eu”.
-- Interfejs w języku polskim i angielskim.
-- Automatyczne dopasowanie języka do ustawień WordPressa.
-
-## Wymagania techniczne
-
-- WordPress.
-- PHP 7.4 lub nowszy.
-- Rozszerzenie PHP mbstring.
-- Prawidłowo działający WP-Cron.
-- Konto ElevenLabs oraz klucz API.
-- Uprawnienia do zapisu w katalogu uploads WordPressa.
+- Odtwarzacz audio, regulacja prędkości i pobieranie MP3.
+- Automatyczne generowanie i obliczanie długości nagrania.
+- Personalizacja kolorystyki i integracja z LiteSpeed Cache.
+- Opcjonalne oznaczenie autora oraz tłumaczenia PL/EN.
 
 ## Instalacja
 
-1. Pobierz pakiet instalacyjny z GitHub Releases, gdy będzie dostępny.
-2. Przejdź do Wtyczki → Dodaj nową → Wyślij wtyczkę na serwer.
-3. Prześlij archiwum ZIP i aktywuj FRNET Audio.
-4. Przejdź do Ustawienia → FRNET Audio.
-5. Wprowadź klucz API ElevenLabs.
-6. Wybierz preferowany głos i model.
-7. Zapisz ustawienia.
-8. Wygeneruj nagranie dla opublikowanego wpisu, który nie jest zabezpieczony hasłem.
-
-## Wymagane uprawnienia API ElevenLabs
-
-Klucz API powinien posiadać następujące uprawnienia:
-
-| Uprawnienie | Dostęp |
-|---|---|
-| Text to Speech | Access |
-| Voices | Read |
-| Models | Access |
-
-Nie jest wymagany pełny dostęp do konta ElevenLabs.
-
-Klucz API można utworzyć w panelu [ElevenLabs](https://elevenlabs.io/app/settings/api-keys).
+Zainstaluj pakiet ZIP, aktywuj wtyczkę, przejdź do Ustawienia → FRNET Audio, podaj klucz API i identyfikator głosu, a następnie zapisz ustawienia. Generuj audio z publicznego wpisu bez hasła. Wymagane PHP 7.4+, mbstring i działający WP-Cron. Klucz API musi mieć dostęp Text to Speech oraz Voices: Read.
 
 ## Prywatność i koszty
 
-FRNET Audio jest bezpłatnym oprogramowaniem open source. Do generowania nagrań wymagane jest konto ElevenLabs. Generowanie audio może wykorzystywać płatne kredyty tej usługi.
+ElevenLabs otrzymuje dane uwierzytelniające, ustawienia głosu i modelu oraz tekst artykułu lub próbki. Próbki głosów mogą korzystać z zewnętrznych serwerów. Generowanie może zużywać płatne kredyty. Pliki MP3 są publiczne; lokalne nagrania są usuwane po zmianie widoczności wpisu na niepubliczną lub jego usunięciu, ale kopii zewnętrznych nie można wycofać. Nie generuj poufnych treści. Automatyczne generowanie i oznaczenie autora są domyślnie wyłączone.
 
-ElevenLabs otrzymuje klucz API w celu uwierzytelnienia, ustawienia głosu i modelu oraz treść artykułu lub tekstu testowego. Odsłuchiwanie próbek głosów może wymagać połączenia z zewnętrznymi serwerami.
+[Regulamin](https://elevenlabs.io/terms-of-use) | [Prywatność](https://elevenlabs.io/privacy-policy)
 
-Wygenerowane pliki MP3 są przechowywane lokalnie w katalogu uploads WordPressa i są publicznie dostępne.
+## Status i licencja
 
-Wtyczka usuwa lokalnie wygenerowane nagrania po zmianie widoczności wpisu na niepubliczną lub jego usunięciu. Nie ma możliwości wycofania kopii zapisanych w zewnętrznych systemach cache ani plików pobranych wcześniej przez użytkowników.
-
-Nie należy generować nagrań zawierających poufne informacje.
-
-Automatyczne generowanie nagrań oraz oznaczenie autora wtyczki są domyślnie wyłączone w nowych instalacjach.
-
-- [Regulamin ElevenLabs](https://elevenlabs.io/terms-of-use)
-- [Polityka prywatności ElevenLabs](https://elevenlabs.io/privacy-policy)
-
-## Historia zmian
-
-### 1.0.0
-
-- Pierwsze wydanie publiczne.
-- Polski i angielski interfejs.
-- Udoskonalone zabezpieczenia i zarządzanie plikami.
-- Generowanie w tle i zabezpieczenie procesów współbieżnych.
-- Ulepszona obsługa błędów API ElevenLabs.
-- Poprawki zgodności ze standardami WordPressa.
-- Optymalizacja ładowania zasobów odtwarzacza.
-- Integracja z LiteSpeed Cache.
-
-## Status projektu
-
-Wersja 1.0.0 została przygotowana do publicznej dystrybucji. Trwa końcowa weryfikacja przed zgłoszeniem do oficjalnego katalogu WordPress.org.
-
-Nie należy instalować wersji publicznej i prywatnej wtyczki jednocześnie na tej samej stronie WordPress.
-
-## Wsparcie i rozwój
-
-- [Oficjalna strona projektu](https://frnet.eu/)
-- [Zgłaszanie błędów i propozycji](https://github.com/frnet-eu/frnet-audio/issues)
-- [Wydania wtyczki](https://github.com/frnet-eu/frnet-audio/releases)
-
-## Licencja
-
-GPL-2.0-or-later.
-
-Copyright 2026 FRNET.eu.
+Wersja 1.0.0 jest dostępna w [GitHub Releases](https://github.com/frnet-eu/frnet-audio/releases). Zgłoszona do WordPress.org 30 listopada 2026 r.; oczekuje na weryfikację. Nie instaluj razem z edycją prywatną. GPL-2.0-or-later. Projekt: [FRNET.eu](https://frnet.eu/).
