@@ -1,0 +1,28 @@
+=== FRNET Audio ===
+Tags: text to speech, audio, elevenlabs, accessibility
+Requires PHP: 7.4
+Stable tag: 1.0.0
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Generate MP3 narration of WordPress posts using your own ElevenLabs account.
+
+== Description ==
+FRNET Audio generates narration in the background using WP-Cron and adds an audio player to posts. It supports manual generation, optional automatic generation on publication, voice selection, playback speed, and MP3 downloads. The current development build has a Polish interface. Author credit is optional and disabled by default. Generate only published posts without password protection.
+
+== External services ==
+This plugin uses ElevenLabs for text-to-speech and voice selection. An ElevenLabs account and API key are required. Requests send the API key for authentication, selected voice and model, and, for synthesis, the post title and content (including neighboring text chunks where applicable) or test text. Voice previews may load audio from external URLs supplied by ElevenLabs. Synthesis may consume paid credits. Automatic generation is disabled by default. Generated MP3 files are publicly accessible in WordPress uploads. Do not generate confidential content.
+
+Service: https://elevenlabs.io/
+Terms: https://elevenlabs.io/terms-of-use
+Privacy: https://elevenlabs.io/privacy-policy
+
+== Installation ==
+1. Upload and activate the plugin ZIP.
+2. Open Settings > FRNET Audio and enter your ElevenLabs API key and voice ID.
+3. Save settings, then open a saved post and start generation in the FRNET Audio panel.
+4. Ensure WP-Cron is operational.
+
+== Changelog ==
+= 1.0.0 =
+* Initial public development build based on private version 1.2.4. Not yet submitted to WordPress.org.
