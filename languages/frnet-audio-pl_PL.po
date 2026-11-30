@@ -246,3 +246,6 @@ msgstr "Włącz dźwięk"
 
 msgid "[redacted]"
 msgstr "[ukryto]"
+
+msgid "Remove saved API key"
+msgstr "Usuń zapisany klucz API"

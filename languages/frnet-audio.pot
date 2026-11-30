@@ -246,3 +246,6 @@ msgstr ""
 
 msgid "[redacted]"
 msgstr ""
+
+msgid "Remove saved API key"
+msgstr ""

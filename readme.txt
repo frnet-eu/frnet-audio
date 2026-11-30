@@ -24,6 +24,12 @@ Privacy: https://elevenlabs.io/privacy-policy
 4. Ensure WP-Cron is operational.
 
 == Changelog ==
+= 1.0.0-beta.2 =
+- Recheck post visibility after synthesis and before attachment creation.
+- Handle scheduling failures and redact API keys in transport errors.
+- Add an option to remove the saved API key.
+- Remove failed final MP3 on attachment insertion failure.
+
 = 1.0.0-beta.1 =
 * Added English and Polish interface localization.
 = 1.0.0 =

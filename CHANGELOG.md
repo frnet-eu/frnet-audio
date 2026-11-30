@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0-beta.2
+- Recheck post visibility after synthesis and before attachment creation.
+- Handle scheduling failures and redact API keys in transport errors.
+- Add an option to remove the saved API key.
+- Remove failed final MP3 on attachment insertion failure.
+
 ## 1.0.0-beta.1
 - English default and Polish gettext catalog.
 - Localized admin and player messages; preserved existing job state values.
