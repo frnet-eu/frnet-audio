@@ -18,3 +18,9 @@
 - Restricted new synthesis to published posts without passwords.
 - Disabled HTTP redirects for authenticated ElevenLabs requests.
 - Added syntax-check workflow.
+
+
+### 1.0.0-beta.3
+- Revoke locally generated recordings when a post becomes non-public or is deleted; external caches and copies cannot be recalled.
+- Clean failed and cancelled jobs; serialize workers using filesystem locks.
+- Limit player assets to relevant pages.

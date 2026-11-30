@@ -22,3 +22,9 @@ PHP and JavaScript syntax checks are not a substitute for WordPress integration 
 ## License
 
 GPL-2.0-or-later. Developed by [FRNET.eu](https://frnet.eu/).
+
+
+### 1.0.0-beta.3
+- Revoke locally generated recordings when a post becomes non-public or is deleted; external caches and copies cannot be recalled.
+- Clean failed and cancelled jobs; serialize workers using filesystem locks.
+- Limit player assets to relevant pages.

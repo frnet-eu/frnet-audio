@@ -34,3 +34,9 @@ Privacy: https://elevenlabs.io/privacy-policy
 * Added English and Polish interface localization.
 = 1.0.0 =
 * Initial public development build based on private version 1.2.4. Not yet submitted to WordPress.org.
+
+
+### 1.0.0-beta.3
+- Revoke locally generated recordings when a post becomes non-public or is deleted; external caches and copies cannot be recalled.
+- Clean failed and cancelled jobs; serialize workers using filesystem locks.
+- Limit player assets to relevant pages.
