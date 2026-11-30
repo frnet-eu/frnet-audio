@@ -1,7 +1,9 @@
 === FRNET Audio ===
+Contributors: frneteu
+Tested up to: 7.1
 Tags: text to speech, audio, elevenlabs, accessibility
 Requires PHP: 7.4
-Stable tag: trunk
+Stable tag: 1.0.0-beta.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +26,14 @@ Privacy: https://elevenlabs.io/privacy-policy
 4. Ensure WP-Cron is operational.
 
 == Changelog ==
+= 1.0.0-beta.4 =
+- Align plugin metadata and address Plugin Check findings.
+- Preserve native streaming and locking with documented exceptions.
+
+= 1.0.0-beta.3 =
+- Revoke local recordings for non-public or deleted posts.
+- Clean failed and cancelled jobs; serialize workers using filesystem locks.
+- Limit player assets to relevant pages.
 = 1.0.0-beta.2 =
 - Recheck post visibility after synthesis and before attachment creation.
 - Handle scheduling failures and redact API keys in transport errors.
@@ -36,7 +46,3 @@ Privacy: https://elevenlabs.io/privacy-policy
 * Initial public development build based on private version 1.2.4. Not yet submitted to WordPress.org.
 
 
-### 1.0.0-beta.3
-- Revoke locally generated recordings when a post becomes non-public or is deleted; external caches and copies cannot be recalled.
-- Clean failed and cancelled jobs; serialize workers using filesystem locks.
-- Limit player assets to relevant pages.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0-beta.4
+- Align plugin metadata and address Plugin Check findings.
+- Document native stream and LiteSpeed integration exceptions.
+
 ## 1.0.0-beta.2
 - Recheck post visibility after synthesis and before attachment creation.
 - Handle scheduling failures and redact API keys in transport errors.
