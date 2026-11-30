@@ -249,3 +249,13 @@ msgstr "[ukryto]"
 
 msgid "Remove saved API key"
 msgstr "Usuń zapisany klucz API"
+
+
+msgid "The ElevenLabs API key needs Voices: Read permission. Update the key permissions and save the key in FRNET Audio settings."
+msgstr "Klucz API ElevenLabs wymaga uprawnienia Voices: Read. Zmień uprawnienia klucza i zapisz klucz w ustawieniach FRNET Audio."
+
+msgid "The ElevenLabs API key lacks a required permission. Check the key permissions."
+msgstr "Klucz API ElevenLabs nie posiada wymaganego uprawnienia. Sprawdź uprawnienia klucza."
+
+msgid "ElevenLabs authentication failed. Check your API key and permissions."
+msgstr "Uwierzytelnianie ElevenLabs nie powiodło się. Sprawdź klucz API i jego uprawnienia."

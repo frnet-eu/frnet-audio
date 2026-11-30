@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+- Prepare first public release.
+- Improve localized ElevenLabs permission and authentication messages.
+- Document required API permissions.
+
 ## 1.0.0-beta.4
 - Align plugin metadata and address Plugin Check findings.
 - Document native stream and LiteSpeed integration exceptions.

@@ -249,3 +249,13 @@ msgstr ""
 
 msgid "Remove saved API key"
 msgstr ""
+
+
+msgid "The ElevenLabs API key needs Voices: Read permission. Update the key permissions and save the key in FRNET Audio settings."
+msgstr ""
+
+msgid "The ElevenLabs API key lacks a required permission. Check the key permissions."
+msgstr ""
+
+msgid "ElevenLabs authentication failed. Check your API key and permissions."
+msgstr ""
