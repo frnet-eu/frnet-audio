@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+- Address WordPress.org review feedback: prefixes, text domain, optional branding and documentation.
+- Remove bundled translation catalogs in favor of community translations.
+
 ## 1.0.0
 - Prepare first public release.
 - Improve localized ElevenLabs permission and authentication messages.
